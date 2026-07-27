@@ -4,27 +4,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reservation Page</title>
+    <title>Contact &amp; Reservations – Eve's Kitchen</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <form action="submit">
-        <label for="Full Name">Full Name:</label><br>
-        <input type="text" id="name" name="name"><br><br>
-        <label for="Phone Number">Phone Number:</label><br>
-        <input type="number" id="number" name="number"><br><br>
-        <label for="Email">Email:</label><br>
-        <input type="Email" id="Email" name="Email"><br><br>
-        <label for="Date">Date:</label><br>
-        <input type="Date" id="Date" name="Date"><br><br>
-        <label for="time">Time:</label><br>
-        <input type="Time" id="time" name="Time"><br><br>
-        <label for="Number of guest">Number of guests</label><br>
-        <input type="number" id="Number" name="Number of guests"><br><br>
-        <label for="special requests">special requests</label>
-        <input type="text" id="name" name="special requests"><br><br>
-        <input type="submit" value="submit">
-    </form>
-</body>
 
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Eve's <span>Kitchen</span></div>
+        <ul class="nav-links">
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="About.html">About Us</a></li>
+            <li><a href="reservation.html" class="active">Contact Us</a></li>
+        </ul>
+        <a href="reservation.html" class="nav-btn">Reserve a Table</a>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h1>Contact &amp; Reservations</h1>
+        <p>We'd love to hear from you. Reach out or reserve your table below.</p>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+
+        <!-- INFO COLUMN -->
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p>Whether you have a question about our menu, want to make a reservation, or simply want to say hello — we're always happy to hear from you.</p>
+
+            <div class="info-item">
+                <div class="icon">&#128205;</div>
+                <div>
+                    <h4>Location</h4>
+                    <p>Simbock, Yaounde, Cameroon</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="icon">&#128222;</div>
+                <div>
+                    <h4>Phone</h4>
+                    <p>+237 654343670</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="icon">&#9993;</div>
+                <div>
+                    <h4>Email</h4>
+                    <p>hello@eveskitchen.com</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="icon">&#128336;</div>
+                <div>
+                    <h4>Opening Hours</h4>
+                    <p>Monday – Saturday: 8:00 AM – 10:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FORM COLUMN -->
+        <div class="contact-form-wrap">
+            <form class="contact-form" action="#" method="post">
+                <h2>Make a Reservation</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="first-name">First Name *</label>
+                        <input type="text" id="first-name" name="first_name" placeholder="Eva" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name *</label>
+                        <input type="text" id="last-name" name="last_name" placeholder="Tayong" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="Eva@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+237 6XX XXX XXX" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Reservation Date *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Preferred Time *</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests *</label>
+                    <select id="guests" name="guests" required>
+                        <option value="" disabled selected>Select number of guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="7+">7+ Guests (large group)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message / Special Requests</label>
+                    <textarea id="message" name="message" placeholder="Dietary requirements, special occasions, accessibility needs…"></textarea>
+                </div>
+
+                <button type="submit" class="form-submit">Confirm Reservation</button>
+            </form>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo">Eve's Kitchen</div>
+                <p>Authentic flavours, genuine hospitality. Located in the heart of Simbock, Yaounde.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="Menu.html">Menu</a></li>
+                    <li><a href="About.html">About Us</a></li>
+                    <li><a href="reservation.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <ul>
+                    <li>Mon – Sat: 8AM – 10PM</li>
+                    <li>Sunday: Closed</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Eve's Kitchen. All rights reserved. &nbsp;|&nbsp; Simbock, Yaounde, Cameroon</p>
+        </div>
+    </footer>
+
+</body>
 </html>
